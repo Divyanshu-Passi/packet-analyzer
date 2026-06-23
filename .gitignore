@@ -1,0 +1,18 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+/build/
+
+# Generated captures
+output.pcap
+
+# Documentation to ignore
+WINDOWS_SETUP.md
+
+# IDE / OS files
+.vscode/
+.vs/
+*.suo
+*.user
+.DS_Store
